@@ -27,8 +27,7 @@ Concatenate all approved clips → final flythrough video
 
 ```bash
 cd flow-reborn
-uv venv && source .venv/bin/activate
-uv pip install -r requirements.txt
+uv sync
 ```
 
 ## Configuration
@@ -51,7 +50,7 @@ OPENROUTER_API_KEY=your_key_here
 ## Running
 
 ```bash
-streamlit run app.py
+uv run streamlit run app.py
 ```
 
 Opens at http://localhost:8501
