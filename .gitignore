@@ -1,0 +1,9 @@
+outputs/
+.env
+__pycache__/
+*.pyc
+.streamlit/
+venv/
+.venv/
+*.egg-info/
+dist/
